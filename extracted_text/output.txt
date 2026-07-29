@@ -1,0 +1,68 @@
+SANJANA K
+shrathikasanju@gmail.com | +1 616-341-5245 | LinkedIn
+PROFESSIONAL SUMMARY
+AI/ML Engineer with 5 years of experience, advancing from Data Scientist to Machine Learning Engineer, delivering projects in
+healthcare and financial services. Skilled in building machine learning, NLP, and Generative AI solutions, including document
+intelligence, fraud detection, and LLM-based retrieval systems. Strong expertise in RAG pipelines, API-based services, and
+cloud MLOps workflows, ensuring data quality, model reliability, and regulatory compliance. Known for translating business
+challenges into scalable, production-ready AI solutions.
+PROFESSIONAL EXPERIENCE
+AI / ML Engineer | Elevance Health | USA
+February 2025 – Present
+Project Description & Impact: Currently building and scaling AI and Generative AI solutions to automate healthcare workflows, improve
+information retrieval, and support compliant decision-making.
+• Engineered Python-based Machine Learning solutions across 10+ healthcare workflows, processing 2M+ records for train-
+ing/inference and reducing manual effort enterprise-wide.
+• Architected Generative AI applications with LangChain and Semantic Kernel, deploying RAG pipelines (FAISS, Pinecone) to
+securely summarize 500K+ clinical records for 20+ teams.
+• Orchestrated agent-based Conversational AI workflows with CrewAI, summarizing and validating tens of thousands of weekly
+documents while improving consistency and reducing hallucinations.
+• Released FastAPI REST inference services and productionized models on Azure ML, managing 50+ experiments, 20+ versions,
+and sub-second deployments across 5 services.
+• Automated LLM Prompt engineering and evaluation pipelines, processing thousands of weekly prompts and fine-tuning
+open-source models for 100K+ clinical queries.
+• Integrated HIPAA-compliant AI systems with enterprise platforms and implemented GitHub Actions CI/CD pipelines, cutting
+deployment cycles from days to hours.
+Machine Learning Engineer | State Street | USA
+June 2023 – December 2024
+Project Description & Impact: Delivered machine learning and NLP solutions to enhance fraud detection, risk analysis, and document
+intelligence in regulated financial systems.
+• Developed Deep Learning models for fraud detection and risk analytics, processing over 10 million transaction records with
+99% data quality management.
+• Designed NLP pipelines using SpaCy and Hugging Face to classify and analyze sentiment for 50,000+ financial documents
+monthly.
+• Formulated feature engineering workflows for datasets of up to 5 million rows, enabling Scalable ML pipelines for model
+training.
+• Executed ML workloads on AWS (EC2, SageMaker, S3), supporting simultaneous training of 15 models.
+• Administered dataset storage and versioning using AWS S3, managing over 200 GB of structured and unstructured data.
+• Prototyped LLM agent workflows for analyzing 10,000+ financial documents to assess automation potential.
+• Optimized production ML pipelines with Python and MLOps tools like MLflow, reducing manual effort by over 50 hours per
+month.
+• Exposed ML models as REST APIs for real-time inference across 5 business applications.
+• Tracked model performance and logged trends to monitor data drift for over 12 production models.
+• Led cross-functional collaboration with business and compliance teams to meet regulatory expectations in 4+ audit cycles.
+Data Scientist | SLK Software | INDIA
+June 2021 – December 2022
+Project Description & Impact: Built data-driven predictive models and analytical dashboards to support forecasting and business decision-
+making for retail and finance clients.
+• Analyzed structured and unstructured datasets totaling over 1 million records to extract actionable business insights.
+• Constructed Custom ML architectures using Scikit-learn and XGBoost for demand forecasting across 10 retail clients.
+• Refined data cleaning, preprocessing, and feature selection for 5 large-scale projects, enhancing overall data quality by 15%.
+• Investigated trends and anomalies via EDA to support quarterly stakeholder planning meetings.
+• Authored reusable Python notebooks and technical documentation for over 15 repeatable analysis workflows.
+• Curated Python libraries and data pipelines to support end-to-end workflows for multiple predictive projects.
+• Developed Power BI dashboards delivering insights to 100+ business users.
+• Facilitated early-stage model deployment by collaborating with ML engineers and documenting assumptions and findings for
+3+ projects.
+TECHNICAL SKILLS
+Programming: Python, JavaScript, Rust, C#, SQL
+ML & AI: Machine Learning, Deep Learning, TensorFlow, PyTorch, Keras, Scikit-learn, Hugging Face, XGBoost
+Generative AI: LLMs, GPT, VAEs, GANs, LangChain, RAG, Prompt engineering, CrewAI, Semantic Kernel
+Data & NLP: Pandas, NumPy, SpaCy, NLTK, OpenCV, Data quality management
+MLOps & Deployment: MLOps tools, MLflow, Weights & Biases, Airflow, FastAPI, Docker, Kubernetes, CI/CD pipelines
+Cloud: Azure ML, AWS (SageMaker, EC2, Lambda, S3), GCP, Scalable ML pipelines
+Databases: PostgreSQL, MongoDB, Redis
+Visualization: Power BI, Plotly, Matplotlib, Seaborn
+EDUCATION
+Trine University | Master’s in Business Analytics | USA
+2024
