@@ -4,25 +4,67 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Intelligent Document Processing</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-    <div class="container">
-        <h1>📄 Intelligent Document Processing</h1>
+<div class="container">
 
-        <p>Upload a PDF document and extract its text.</p>
+    <h1>📄 Intelligent Document Processing</h1>
 
-        <input type="file" id="pdfFile" accept=".pdf">
+    <p>Upload a PDF document and extract its text.</p>
 
-        <button onclick="uploadPDF()">Upload PDF</button>
+    <input
+        type="file"
+        id="pdfFile"
+        accept=".pdf"
+    >
 
-        <h2>Extracted Text</h2>
+    <br><br>
 
-        <textarea id="result" rows="20" readonly></textarea>
+    <button onclick="uploadPDF()">
+        Upload PDF
+    </button>
+
+    <div id="documentDetails" class="hidden">
+
+        <h2>Document Details</h2>
+
+        <p>
+            <strong>File Name:</strong>
+            <span id="fileName">-</span>
+        </p>
+
+        <p>
+            <strong>Word Count:</strong>
+            <span id="wordCount">-</span>
+        </p>
+
+        <p>
+            <strong>Character Count:</strong>
+            <span id="characterCount">-</span>
+        </p>
+
+        <p>
+            <strong>Status:</strong>
+            <span id="status">-</span>
+        </p>
+
     </div>
 
-    <script src="script.js"></script>
+    <h2>Extracted Text</h2>
+
+    <textarea
+        id="result"
+        rows="20"
+        readonly
+    ></textarea>
+
+</div>
+
+<script src="script.js"></script>
 
 </body>
 </html>

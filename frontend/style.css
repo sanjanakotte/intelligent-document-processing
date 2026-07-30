@@ -1,42 +1,93 @@
-body{
+* {
+    box-sizing: border-box;
+}
+
+body {
     font-family: Arial, sans-serif;
-    background:#f4f4f4;
-    margin:0;
-    padding:40px;
+    background: #f4f7fb;
+    margin: 0;
+    padding: 40px 20px;
 }
 
-.container{
-    width:80%;
-    max-width:900px;
-    margin:auto;
-    background:white;
-    padding:30px;
-    border-radius:10px;
-    box-shadow:0 0 10px rgba(0,0,0,0.2);
+.container {
+    width: 90%;
+    max-width: 950px;
+    margin: auto;
+    background: white;
+    padding: 32px;
+    border-radius: 14px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
 }
 
-h1{
-    text-align:center;
+h1 {
+    text-align: center;
+    color: #1f3c88;
+    margin-bottom: 10px;
 }
 
-button{
-    margin-top:15px;
-    padding:12px 20px;
-    background:#007bff;
-    color:white;
-    border:none;
-    border-radius:5px;
-    cursor:pointer;
-    font-size:16px;
+.container > p {
+    text-align: center;
+    color: #555;
+    margin-bottom: 25px;
 }
 
-button:hover{
-    background:#0056b3;
+input[type="file"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background: #fafafa;
 }
 
-textarea{
-    width:100%;
-    margin-top:20px;
-    padding:10px;
-    font-size:15px;
+button {
+    margin-top: 15px;
+    padding: 12px 22px;
+    background: #0d6efd;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #0b5ed7;
+}
+
+.document-details {
+    margin-top: 25px;
+    padding: 20px;
+    background: #eef5ff;
+    border-left: 5px solid #0d6efd;
+    border-radius: 8px;
+}
+
+.document-details h2 {
+    margin-top: 0;
+    color: #1f3c88;
+}
+
+.document-details p {
+    margin: 10px 0;
+}
+
+.hidden {
+    display: none;
+}
+
+h2 {
+    margin-top: 28px;
+    color: #222;
+}
+
+textarea {
+    width: 100%;
+    margin-top: 10px;
+    padding: 15px;
+    font-size: 15px;
+    line-height: 1.5;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    resize: vertical;
+    min-height: 350px;
 }
